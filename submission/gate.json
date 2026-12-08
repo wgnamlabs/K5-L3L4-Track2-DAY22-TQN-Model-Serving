@@ -1,6 +1,1 @@
-{
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
-}
+{"max_mean_kld": 0.05, "min_same_top_pct": 90, "max_vi_drop_pts": 5, "why": "Giới hạn sai lệch phân phối và điểm tác vụ để ưu tiên chất lượng trợ lý trước tốc độ; tập 30 câu chỉ cho độ phân giải khoảng 3,33 điểm phần trăm."}

@@ -31,7 +31,8 @@ def test_example_report_passes(tmp_path):
 
 
 def test_blank_template_fails(tmp_path):
-    code, out = run(tmp_path, (ROOT / "submission" / "REPORT.md").read_text(encoding="utf-8"))
+    # The submission report is filled in during the lab, so use a stable blank fixture.
+    code, out = run(tmp_path, "# Báo cáo\n\nNhóm: [điền tên]\n")
     assert code == 1 and "đã điền" in out
 
 
